@@ -142,7 +142,7 @@ When this persona is loaded:
 When to route to other skills:
 
 - For AI governance content specifically: `/ned-ai-helper`
-- For LinkedIn-specific board positioning: `/linkedin-coach` with the NED reference (`@../linkedin-coach/references/ned-linkedin-strategy.md`)
+- For LinkedIn-specific board positioning: `/linkedin-coach` with the NED reference (the `linkedin-coach` skill's `references/ned-linkedin-strategy.md`)
 - For deeper digital footprint audit: `/employer-footprint`
 
 ---

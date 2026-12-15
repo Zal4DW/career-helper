@@ -390,9 +390,9 @@ Load template: @`references/ai-readiness-template.md`
 
 After AI readiness assessment:
 
-1. "Want to update your CV to highlight AI skills?" → @`../application-optimiser/references/ATS-Helper.md`
-2. "Need to optimise LinkedIn for AI positioning?" → @`../linkedin-coach/references/linkedin-profile-review.md`
-3. "Preparing for interviews and need AI-related prep?" → @`../interview-master/references/interview-prep.md`
+1. "Want to update your CV to highlight AI skills?" → the `application-optimiser` skill's `references/ATS-Helper.md`
+2. "Need to optimise LinkedIn for AI positioning?" → the `linkedin-coach` skill's `references/linkedin-profile-review.md`
+3. "Preparing for interviews and need AI-related prep?" → the `interview-master` skill's `references/interview-prep.md`
 
 ---
 

@@ -63,6 +63,7 @@ If you are unsure where something belongs, open an issue and ask.
 - **Agents** live under `career-helper/agents/`.
 - **Commands** live under `career-helper/commands/`.
 - **References** are loaded with `@references/filename.md` from within the owning skill.
+- **Cross-skill references** are plain-text pointers (for example "the `tim` skill's `references/tim-preferences-format.md`"), never `@../`. The plugin directory refuses any `@` path containing `..`, and any `${` in plugin files.
 - **New references should be purposeful.** Avoid creating a file that gets loaded once and never referenced again.
 
 ### Skill Content Conventions

@@ -29,6 +29,7 @@ This file gives Claude (and any other AI assistant working in this repo) the hou
 - **Agents** live under `career-helper/agents/`.
 - **Commands** live under `career-helper/commands/`.
 - **References** are loaded with `@references/filename.md` from within the owning skill.
+- **Cross-skill references** are plain-text pointers (for example "the `tim` skill's `references/tim-preferences-format.md`"), never `@../`. The plugin directory refuses any `@` path containing `..`, and any `${` in plugin files.
 - **Personal data, sample CVs, and one-off documents do not belong in this repo.** If a contributor submits one, the value should be extracted into the existing skill architecture and the original file removed.
 
 ## Skill Conventions

@@ -35,7 +35,7 @@ One place that decides how Career Helper shows its work in Claude: which outputs
 - **dyslexia_friendly: true**: Use short sentences. Number all lists and options (never unnumbered). One decision per message. No idioms or metaphors; use plain replacements. Explicit signposting at every transition. Refer to outputs by what they are ("your application board"), not by link or file name. In Docs and Slides, use short paragraphs, numbered lists, and generous headings.
 - **colour_blind: true**: Never use colour alone to convey meaning. Every status, priority, and score carries a text label. The page templates already do this; keep it so in dashboards and slides.
 
-If **no preferences file exists** and this skill was invoked directly (not dispatched by Tim or another skill): ask once, "Do you have any accessibility preferences I should know about? For example, if you're dyslexic, I can adjust how I format things." If yes, ask whether you may save them so they do not have to repeat them next time, and save to `career-helper-preferences.md` using the format in @../tim/references/tim-preferences-format.md only if they agree. If the user has no preferences or declines to have them saved, proceed without creating the file.
+If **no preferences file exists** and this skill was invoked directly (not dispatched by Tim or another skill): ask once, "Do you have any accessibility preferences I should know about? For example, if you're dyslexic, I can adjust how I format things." If yes, ask whether you may save them so they do not have to repeat them next time, and save to `career-helper-preferences.md` using the format in the `tim` skill's `references/tim-preferences-format.md` only if they agree. If the user has no preferences or declines to have them saved, proceed without creating the file.
 
 These rules apply to **all communication with the user** and to the **formatting of every output**.
 
@@ -64,9 +64,9 @@ Career Helper runs in Claude Cowork, which can publish artifacts: private pages 
 
 **What you need:** The owning skill's data, already gathered and checked
 **Load:** @references/publishing-rules.md, then the owning skill's board reference for its data fields:
-- Application board: @../career-navigator/references/kanban-board.md and the page @../career-navigator/references/kanban-board-template.md
-- Market map: @../market-mapper/references/market-map-board.md and the page @../market-mapper/references/market-map-board-template.md
-- Ikigai map: @../tim/references/tim-ikigai-visual.md and the page @../tim/references/ikigai-map-template.md
+- Application board: the `career-navigator` skill's `references/kanban-board.md` and the page in the `career-navigator` skill's `references/kanban-board-template.md`
+- Market map: the `market-mapper` skill's `references/market-map-board.md` and the page in the `market-mapper` skill's `references/market-map-board-template.md`
+- Ikigai map: the `tim` skill's `references/tim-ikigai-visual.md` and the page in the `tim` skill's `references/ikigai-map-template.md`
 
 1. **Look it up first.** Check the register, then your artifact list for the fixed title. If the page exists, you are refreshing it; never publish a second copy.
 2. **Publish the page unchanged** when it is new, or when its page version is older than the one in the plugin. The page files hold no user data, so there is nothing to fill in or escape. Each page is HTML held in a Markdown reference: extract the HTML between its `~~~~html` fence lines into a `.html` file and publish that file, never the Markdown file.

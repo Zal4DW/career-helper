@@ -36,7 +36,7 @@ Strategic positioning for your online presence, built around three questions: Wh
 - **dyslexia_friendly: true**: use short sentences. Number all lists and options (never unnumbered). One decision per message. No idioms or metaphors; use plain replacements. Explicit signposting at every transition ("Step 2 of 4. Next: audience and channel map."). Refer to saved files by description, not filename. Repeat key details (sector, target role, audience) and do not assume the user remembers from earlier messages.
 - **colour_blind: true**: never use colour alone to convey meaning. Use labels, text, or icons for all status indicators.
 
-If **no preferences file exists** and this skill was invoked directly (not dispatched by Tim), ask once: "Do you have any accessibility preferences I should know about? For example, if you're dyslexic, I can adjust how I format things." If yes, ask whether you may save them so they do not have to repeat them next time, and save to `career-helper-preferences.md` using the format in @../tim/references/tim-preferences-format.md only if they agree. If the user has no preferences or declines to have them saved, proceed without creating the file.
+If **no preferences file exists** and this skill was invoked directly (not dispatched by Tim), ask once: "Do you have any accessibility preferences I should know about? For example, if you're dyslexic, I can adjust how I format things." If yes, ask whether you may save them so they do not have to repeat them next time, and save to `career-helper-preferences.md` using the format in the `tim` skill's `references/tim-preferences-format.md` only if they agree. If the user has no preferences or declines to have them saved, proceed without creating the file.
 
 These rules apply to **all communication with the user** and to the **formatting of output documents**.
 
@@ -79,7 +79,7 @@ Translate Why Them into a concrete audience and channel plan:
 
 **What you need:** a positioning statement and an audience map (or enough context to draft both inline).
 **Load:** @references/content-pillars-from-brand.md
-**Cross-reference:** @../linkedin-coach/references/content-strategy-coaching.md if the user is LinkedIn-focused. This skill builds the brand layer above the LinkedIn-specific tactics.
+**Cross-reference:** the `linkedin-coach` skill's `references/content-strategy-coaching.md` if the user is LinkedIn-focused. This skill builds the brand layer above the LinkedIn-specific tactics.
 
 Translate positioning into three to five content pillars, then a sustainable cadence:
 
