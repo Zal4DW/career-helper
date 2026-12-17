@@ -13,7 +13,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Version
 - **Saving accessibility preferences.** Because the plain pointer no longer loads the preferences format automatically, every skill's Accessibility section now says to read the `tim` skill's `references/tim-preferences-format.md` after you agree to save your preferences and before writing `career-helper-preferences.md`, so the file keeps the shared format.
 
 ### Changed
-- `scripts/check_house_style.py` now fails on `${` and on any `@` reference whose path contains `..` anywhere in the plugin folder, and `CLAUDE.md` and `CONTRIBUTING.md` record the rule.
+- `scripts/check_house_style.py` now fails on `${` and on any `@` reference whose path contains `..` in the plugin folder (an `@` inside an email address is ignored), and `CLAUDE.md` and `CONTRIBUTING.md` record the rule.
 
 ---
 

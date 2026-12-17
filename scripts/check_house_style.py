@@ -49,7 +49,8 @@ ALLOWED_KEYS = {
     "agent": {"name", "description", "model"},
 }
 FILLED_VALUE = re.compile(r"\$\{")
-PARENT_AT_REFERENCE = re.compile(r"@`?[^\s`]*\.\.")
+# The lookbehind skips an @ inside an email address, such as name@example.com...
+PARENT_AT_REFERENCE = re.compile(r"(?<![\w.+-])@`?[^\s`]*\.\.")
 JUNK_NAMES = {".DS_Store", "Thumbs.db", "desktop.ini"}
 SKIP_DIRS = {".git", "node_modules", "__pycache__"}
 
