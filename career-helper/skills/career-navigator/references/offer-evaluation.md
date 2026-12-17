@@ -404,7 +404,7 @@ Load template: @`references/offer-evaluation-template.md`
 After evaluation:
 
 1. "Ready to negotiate? I can help with specific strategies" → @`references/salary-negotiation.md`
-2. "Need more information on a company?" → @`../application-optimiser/references/company-research.md`
+2. "Need more information on a company?" → the `application-optimiser` skill's `references/company-research.md`
 3. "Want to discuss the decision further?" → Continue conversation
 4. "Ready to accept/decline?" → Provide templates
 

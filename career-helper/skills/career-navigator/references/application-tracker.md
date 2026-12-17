@@ -8,7 +8,7 @@
 
 ## Principles
 
-1. **One board, one record.** Every application lives as a card in the board's database. There is only ever one board; find it through `career-helper-artefacts.md` or its fixed title (see `@../career-outputs/references/publishing-rules.md`).
+1. **One board, one record.** Every application lives as a card in the board's database. There is only ever one board; find it through `career-helper-artefacts.md` or its fixed title (see the `career-outputs` skill's `references/publishing-rules.md`).
 2. **You and Claude both write to it.** You move and edit cards on the page; Claude adds and updates them in conversation and in scheduled runs. Each change is stamped with who made it, so nothing you change is silently overwritten.
 3. **Never invent status.** Only record what you have said or what existing files in the application folder confirm. Unknown text fields stay empty and are asked about; never guess a stage or a date.
 4. **Action-oriented.** Every active card should have a next action and, where known, a date. A tracker without next actions is just a list.

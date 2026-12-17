@@ -17,9 +17,9 @@ Act as an expert content strategist specialising in LinkedIn. I want you to audi
 
 **IMPORTANT**: establish the target audience from the user by asking for
 
-TARGETAUDIENCE: "example, cmos, c-suite, decision makers, and to be seen as an AI thoughtleader that can solve problems, get people started in AI"
+TARGET_AUDIENCE (example): "CMOs, c-suite, decision makers, and to be seen as an AI thoughtleader that can solve problems, get people started in AI"
 
-"My target audience is ${{TARGETAUDIENCE}. Focus your analysis accordingly."
+"My target audience is {{TARGET_AUDIENCE}}. Focus your analysis accordingly."
 
 Follow these 3 steps:
 

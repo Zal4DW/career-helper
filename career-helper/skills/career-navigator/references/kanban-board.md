@@ -10,7 +10,7 @@
 
 1. **The board is the record.** Its database holds every application. The workspace file `applications/tracker.md` is a read-only snapshot for portability.
 2. **Never invent status.** Cards are written only from what the user has said or what their files confirm. Unknown fields stay empty.
-3. **One board.** Find it through the register or its fixed title before doing anything; never publish a second copy (see `@../career-outputs/references/publishing-rules.md`).
+3. **One board.** Find it through the register or its fixed title before doing anything; never publish a second copy (see the `career-outputs` skill's `references/publishing-rules.md`).
 4. **Private by default.** The board is visible only to the user unless they share it themselves.
 
 ---

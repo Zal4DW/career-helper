@@ -13,6 +13,8 @@ Checks:
    unverified organisations (Markdown, text, JSON, YAML, and PNG, JPEG, GIF, WebP, or
    ICO images), no file starting with #!, no package manager configuration, no OS junk
    files, and only UTF-8 text with no NUL bytes.
+   It also holds no `${` (the directory reads it as a filled-in value) and no `@`
+   reference whose path contains `..`. Point to another skill's reference in plain text.
 5. Every SKILL.md, command, and agent starts with YAML front matter that has a description
    and uses only the keys the plugin directory accepts.
 
@@ -46,6 +48,9 @@ ALLOWED_KEYS = {
     "command": {"description", "argument-hint"},
     "agent": {"name", "description", "model"},
 }
+FILLED_VALUE = re.compile(r"\$\{")
+# The lookbehind skips an @ inside an email address, such as name@example.com...
+PARENT_AT_REFERENCE = re.compile(r"(?<![\w.+-])@`?[^\s`]*\.\.")
 JUNK_NAMES = {".DS_Store", "Thumbs.db", "desktop.ini"}
 SKIP_DIRS = {".git", "node_modules", "__pycache__"}
 
@@ -117,9 +122,15 @@ def check_plugin_files(problems: list[str]) -> None:
         if b"\x00" in data:
             problems.append(f"{rel}: contains NUL bytes")
         try:
-            data.decode("utf-8")
+            text = data.decode("utf-8")
         except UnicodeDecodeError:
             problems.append(f"{rel}: not valid UTF-8")
+            continue
+        for number, line in enumerate(text.splitlines(), start=1):
+            if FILLED_VALUE.search(line):
+                problems.append(f"{rel}:{number}: '${{' is refused by the plugin directory as a filled-in value")
+            if PARENT_AT_REFERENCE.search(line):
+                problems.append(f"{rel}:{number}: @ reference with '..' is refused by the plugin directory")
 
 
 FRONT_MATTER = re.compile(r"\A---\n(.*?)\n---\n", re.DOTALL)

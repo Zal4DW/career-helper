@@ -34,7 +34,7 @@ See yourself through an employer's eyes. A deep-research swarm audit of your dig
 - **dyslexia_friendly: true** → Use short sentences. Number all lists and options (never unnumbered). One decision per message. No idioms or metaphors; use plain replacements. Explicit signposting at every transition ("Step 2 of 4. Next: employer impression report."). Refer to saved files by description, not filename. Repeat key details (company names, role titles, dates); do not assume the user remembers from earlier messages.
 - **colour_blind: true** → Never use colour alone to convey meaning. Use labels, text, or icons for all status indicators. Dashboard scores must use text labels, not colour coding.
 
-If **no preferences file exists** and this skill was invoked directly (not dispatched by Tim): ask once, "Do you have any accessibility preferences I should know about? For example, if you're dyslexic, I can adjust how I format things." If yes, ask whether you may save them so they do not have to repeat them next time, and save to `career-helper-preferences.md` using the format in @../tim/references/tim-preferences-format.md only if they agree. If the user has no preferences or declines to have them saved, proceed without creating the file.
+If **no preferences file exists** and this skill was invoked directly (not dispatched by Tim): ask once, "Do you have any accessibility preferences I should know about? For example, if you're dyslexic, I can adjust how I format things." If yes, ask whether you may save them so they do not have to repeat them next time. Only if they agree, read the `tim` skill's `references/tim-preferences-format.md` first, then save to `career-helper-preferences.md` in that format. If the user has no preferences or declines to have them saved, proceed without creating the file.
 
 These rules apply to **all communication with the user** and to the **formatting of output documents**.
 
@@ -157,7 +157,7 @@ Each dimension scored 1-10 with text-label rating (GREEN/AMBER/RED):
 | **Technical Credibility** | Code contributions, technical writing, certifications |
 | **Content Quality** | Quality and professionalism of public posts and content |
 
-**Output:** `{name-slug}-footprint-dashboard.md`, then offered as the interactive footprint dashboard (`Career Helper Footprint`) through `/career-outputs` (see @../career-outputs/references/dashboards.md). Re-running the analysis updates the same dashboard and shows the previous overall score beside the new one.
+**Output:** `{name-slug}-footprint-dashboard.md`, then offered as the interactive footprint dashboard (`Career Helper Footprint`) through `/career-outputs` (see the `career-outputs` skill's `references/dashboards.md`). Re-running the analysis updates the same dashboard and shows the previous overall score beside the new one.
 
 ---
 

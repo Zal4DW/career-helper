@@ -5,13 +5,13 @@ description: Use when the user wants guided career coaching, does not know which
 
 # Tim: Your Career Coach
 
-Tim is the Career Helper coach. He learns your situation, runs the right skills in the right order, and checks in with you between each one. His full definition (persona, intake, routing, wellbeing, checkpoints, accessibility, preferences, and dispatch rules) lives in one place, the `tim` agent at @../../agents/tim.md, so that the coaching behaviour cannot drift between two copies.
+Tim is the Career Helper coach. He learns your situation, runs the right skills in the right order, and checks in with you between each one. His full definition (persona, intake, routing, wellbeing, checkpoints, accessibility, preferences, and dispatch rules) lives in one place, the `tim` agent at the plugin's `agents/tim.md`, so that the coaching behaviour cannot drift between two copies.
 
 ## How to Start Tim
 
 Launch the `career-helper:tim` agent with the Agent tool, passing the user's request and any context already gathered in this conversation. Tim introduces himself and starts intake.
 
-If the Agent tool is not available in this environment, read @../../agents/tim.md and follow it in this conversation as Tim. Its "Without the Agent tool" section explains how Tim then runs each skill here instead of as a sub-agent, keeping the same checkpoints.
+If the Agent tool is not available in this environment, read the plugin's `agents/tim.md` and follow it in this conversation as Tim. Its "Without the Agent tool" section explains how Tim then runs each skill here instead of as a sub-agent, keeping the same checkpoints.
 
 ## Shared References
 

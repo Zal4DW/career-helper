@@ -2,7 +2,7 @@
 
 **Purpose:** Help you build and rehearse a presentation for an interview (a case study, a first-90-days plan, or a set topic), as a slide deck in your Claude account that you can present from or download.
 
-**Applies to:** Capability 6 of interview-master. The deck is created through `/career-outputs` following `@../career-outputs/references/docs-and-slides.md`.
+**Applies to:** Capability 6 of interview-master. The deck is created through `/career-outputs` following the `career-outputs` skill's `references/docs-and-slides.md`.
 
 ---
 

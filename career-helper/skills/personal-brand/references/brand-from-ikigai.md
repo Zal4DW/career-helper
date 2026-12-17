@@ -20,7 +20,7 @@ If none of the above apply, ignore this file and run the foundation work fresh.
 
 ## The Mapping
 
-The four ikigai questions in `@../tim/references/tim-ikigai-guide.md` are:
+The four ikigai questions in the `tim` skill's `references/tim-ikigai-guide.md` are:
 
 1. What do you enjoy?
 2. What are you good at?

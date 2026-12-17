@@ -11,7 +11,7 @@
 1. **The board is the record.** Organisations, signals, decision makers, priorities, and themes all live in its database. `market-map.md` is a snapshot.
 2. **Never invent a signal or a person.** Signals and decision makers are written only by Claude, each with a dated public source. The page shows them but does not let anyone type new ones, so every entry keeps its source.
 3. **The seed employer stays private.** It is stored in an owner-only part of the database (`private/seed`) that the page never reads, so it never appears on the board, whoever the board is shared with.
-4. **One board.** Find it through the register or its fixed title before doing anything (see `@../career-outputs/references/publishing-rules.md`).
+4. **One board.** Find it through the register or its fixed title before doing anything (see the `career-outputs` skill's `references/publishing-rules.md`).
 
 ---
 

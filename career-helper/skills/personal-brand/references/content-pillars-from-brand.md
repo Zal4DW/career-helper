@@ -18,7 +18,7 @@ Output:
 4. A long-form, mid-form, and short-form cadence
 5. Voice rules pulled directly from the foundation document
 
-This skill builds the brand-level content layer. For LinkedIn-specific tactics (cadence within LinkedIn, post structures, video scripts), cross-reference `@../linkedin-coach/references/content-strategy-coaching.md`. The two are deliberately complementary; this one tells the user what to talk about and why, the other tells them how to format it on LinkedIn specifically.
+This skill builds the brand-level content layer. For LinkedIn-specific tactics (cadence within LinkedIn, post structures, video scripts), cross-reference the `linkedin-coach` skill's `references/content-strategy-coaching.md`. The two are deliberately complementary; this one tells the user what to talk about and why, the other tells them how to format it on LinkedIn specifically.
 
 ---
 

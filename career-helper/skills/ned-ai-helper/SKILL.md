@@ -10,7 +10,7 @@ description: Use when a Non-Executive Director, governor, or trustee needs board
 - **dyslexia_friendly: true** → Use short sentences. Number all lists and options (never unnumbered). One decision per message. No idioms or metaphors; use plain replacements. Explicit signposting at every transition. Refer to saved files by description, not filename. Board-level jargon is acceptable where required for accuracy, but explain each term on first use.
 - **colour_blind: true** → Never use colour alone to convey meaning. Use labels, text, or icons for all status indicators. Risk matrices must use text labels (e.g. "HIGH", "MEDIUM", "LOW"), not colour coding.
 
-If **no preferences file exists** and this skill was invoked directly (not dispatched by Tim): ask once, "Do you have any accessibility preferences I should know about? For example, if you're dyslexic, I can adjust how I format things." If yes, ask whether you may save them so they do not have to repeat them next time, and save to `career-helper-preferences.md` using the format in @../tim/references/tim-preferences-format.md only if they agree. If the user has no preferences or declines to have them saved, proceed without creating the file.
+If **no preferences file exists** and this skill was invoked directly (not dispatched by Tim): ask once, "Do you have any accessibility preferences I should know about? For example, if you're dyslexic, I can adjust how I format things." If yes, ask whether you may save them so they do not have to repeat them next time. Only if they agree, read the `tim` skill's `references/tim-preferences-format.md` first, then save to `career-helper-preferences.md` in that format. If the user has no preferences or declines to have them saved, proceed without creating the file.
 
 These rules apply to **all communication with the user** and to the **formatting of output documents**.
 
@@ -26,7 +26,7 @@ Board-level AI governance support for Non-Executive Directors, Governors, and Ch
 
 ## Output Format
 
-Write every document as markdown first: it is the reviewable source. Then offer the right surface through `/career-outputs` (see @../career-outputs/references/docs-and-slides.md):
+Write every document as markdown first: it is the reviewable source. Then offer the right surface through `/career-outputs` (see the `career-outputs` skill's `references/docs-and-slides.md`):
 
 1. **Board papers, assessments, and reports** (challenge questions, risk register entries, governance options, change-readiness reports, HITL assessments): offer a **Claude Doc**, titled `{{ORGANISATION}} AI Paper: {{TOPIC}}`. The director can edit it, add comments, and download it as Word or PDF for the board pack. Keep the markdown headings so the Doc matches the template.
 2. **A briefing the director will present** to the board or a committee: offer a **slide deck** (Capability 11).
@@ -281,7 +281,7 @@ Reference: @`references/delegation-matrix.md`
 
 **Input:** The relevant paper from Capabilities 1 to 7 (or the facts to build one), the audience, and the time available
 
-**Output:** A slide deck titled `{{ORGANISATION}} Board AI Briefing`, created through `/career-outputs` following @../career-outputs/references/docs-and-slides.md
+**Output:** A slide deck titled `{{ORGANISATION}} Board AI Briefing`, created through `/career-outputs` following the `career-outputs` skill's `references/docs-and-slides.md`
 
 **Produces:**
 - One decision or question per slide, with headlines that state the point ("Three risks need a named owner")
