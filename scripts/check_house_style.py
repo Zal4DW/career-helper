@@ -49,7 +49,7 @@ ALLOWED_KEYS = {
     "agent": {"name", "description", "model"},
 }
 FILLED_VALUE = re.compile(r"\$\{")
-PARENT_AT_REFERENCE = re.compile(r"@`?[^\s`]*\.\.[/\\]")
+PARENT_AT_REFERENCE = re.compile(r"@`?[^\s`]*\.\.")
 JUNK_NAMES = {".DS_Store", "Thumbs.db", "desktop.ini"}
 SKIP_DIRS = {".git", "node_modules", "__pycache__"}
 

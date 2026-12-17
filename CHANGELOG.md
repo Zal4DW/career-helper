@@ -10,9 +10,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Version
 
 ### Fixed
 - **Plugin directory filled-in values.** The directory refuses, from unverified organisations, any `$` followed by `{` and any `@` reference whose path contains `..`, so version 2.0.1 was refused. The LinkedIn posts helper's `${{TARGETAUDIENCE}` typo is now the placeholder `{{TARGET_AUDIENCE}}`. Every cross-skill `@../` reference (the Accessibility sections, Tim's agent file, the Tim skill, Career Outputs, and the personal-brand, career-transitions, and career-navigator references) is now a plain pointer naming the owning skill and its reference file, for example "the `tim` skill's `references/tim-preferences-format.md`". References within a skill keep their `@references/` form.
+- **Saving accessibility preferences.** Because the plain pointer no longer loads the preferences format automatically, every skill's Accessibility section now says to read the `tim` skill's `references/tim-preferences-format.md` after you agree to save your preferences and before writing `career-helper-preferences.md`, so the file keeps the shared format.
 
 ### Changed
-- `scripts/check_house_style.py` now fails on `${` and on any `@` reference whose path contains `..` in the plugin folder, and `CLAUDE.md` and `CONTRIBUTING.md` record the rule.
+- `scripts/check_house_style.py` now fails on `${` and on any `@` reference whose path contains `..` anywhere in the plugin folder, and `CLAUDE.md` and `CONTRIBUTING.md` record the rule.
 
 ---
 
